@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 11</title>
+</head>
+<body>
+    <script>
+
+        var arr = [];
+        var i=0;
+        
+        function add(){
+            arr[i] = document.getElementById("text1").value;
+            alert("Element: "+arr[i]+ " added at index "+i);
+            i++;
+            document.getElementById("text").value = "";
+        }
+
+        function display(){
+            var alt = "<hr/>"
+            for (var j=0;j<arr.length;j++){
+                alt+= "Element "+j+" = " + arr[j] + "<br/>";
+            }
+            document.getElementById("res").innerHTML = alt;
+            
+        }
+    </script>
+    <input type="text" id="text1">
+    <input type="button" id="button1" value="Add" onclick="add();"></input>
+    <input type="button" id="button2" value="Display" onclick="display();"></input>
+
+    <div id="res"></div>
+</body>
+</html>

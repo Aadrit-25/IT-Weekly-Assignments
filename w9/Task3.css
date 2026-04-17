@@ -1,0 +1,132 @@
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    width: 1000px;
+    height: 900px;
+    border: 1px solid black;
+    padding: 9px;
+    font-family: Arial;
+}
+
+.logo{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+}
+
+.nav{
+    text-align: right;
+}
+
+nav a{
+    display: inline-block;
+    border: 1px solid black;
+    text-decoration: none;
+    color: black;
+    padding: 4px 8px;
+    margin: 0;
+    box-shadow: 2px 2px 4px rgb(0, 0, 0)
+}
+
+.address{
+    position: relative;
+    text-align: right;
+    top: 45px;
+    right: 50px;
+}
+
+#l1{
+    position: relative;
+    top: 35px;
+}
+
+.section{
+    padding-top: 70px;
+}
+
+.section h2{
+    margin-bottom: 10px;
+}
+
+.boxes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.col{
+    background-color: #F0F0F0;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 49%;
+    height: 180px;
+}
+
+.img1{
+    width: 100px;
+    height: 100px;
+}
+
+.info{
+    align-items: left;
+}
+
+.name{
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+}
+
+.footer{
+    border-top: 1px solid black;
+    margin-top: 30px;
+    display: flex;
+    padding-top: 30px;
+    justify-content: space-between;
+}
+
+.SiteMap{
+    border-right: 1px solid black;
+    padding-right: 30px;
+    height: 200px;
+    text-align: left;
+}
+
+.SiteMap a{
+    font-size: 12px;
+    text-decoration: none;
+    color: black;
+}
+
+.CT{
+    padding-left: 30px;
+    border-right: 1px solid black;
+    padding-right: 10px;
+    height: 200px;
+    width: 300px;
+}
+
+body{
+    font-size: 14px;
+}
+.para{
+    font-size: 14px;
+}
+
+.map{
+    padding-left: 30px;
+    display: flex;
+}
+
+.text{
+    padding-left: 20px;
+    font-size: 12px;
+}
+
+nav a:hover{
+    background-color: lightskyblue;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action = "" method="get">
+        <table border="2px">
+            <caption>Registration form</caption>
+            <tr>
+                <th>Enter your first <br>name</th>
+                <td><input type="text" name="fname" placeholder="enter your first name" id="fname"></td>
+            </tr>
+            <tr>
+                <th>Enter your last <br>name</th>
+                <td><input type="text" name="lname" id="lname"></td>
+            </tr>
+            <tr>
+                <th>Enter your<br>password</th>
+                <td><input type="password" name="password" id="pass"></td>
+            </tr>
+            <tr>
+                <th>ReEnter your<br>password</th>
+                <td><input type="password" name="rpassword" id="repass"></td>
+            </tr>
+            <tr>
+                <th>Enter your email</th>
+                <td><input type="email" name="Email" id="email"></td>
+            </tr>
+            <tr>
+                <th>Enter your mobile</th>
+                <td><input type="tel" name="Number" id="num"></td>
+            </tr>
+            <tr>
+                <th>Enter your address</th>
+                <td><textarea></textarea></td>
+            </tr>
+            <tr>
+                <th>Select your gender</th>
+                <td>Male<input type="radio" name="gender" id="male">
+                    Female<input type="radio" name="gender" id="female"></td>
+            </tr>
+            <tr>
+                <th>Select your hobbies</th>
+                <td>hobby1<input type="checkbox" name="hobby1" id="h">
+                hobby2<input type="checkbox" name="hobby2" id="h">
+                hobby3<input type="checkbox" name="hobby3" id="h">    
+                </td>
+            </tr>
+             <tr>
+                <th>Select your DOB</th>
+                <td><input type="date" name="DOB" id="dob"></td>
+            </tr>
+             <tr>
+                <th><label>Select your <br>country</label></th>
+                <td><select name="country">
+                        <option value="C1">Nepal</option>
+                        <option value="C2">China</option>
+                        </select>
+
+            </tr>
+            <tr>
+                <th>Upload your pic</th>
+                <td><input type="file" name="file" id="file"></td>
+            </tr>
+            <th colspan="2">
+                <input type="submit" value="Save My Data">
+                <input type="reset" value="Reset Data">
+            </th>
+        </table>
+        <style>
+            table,th,td{
+                border: 1px solid black;
+                padding: 4px;
+                border-collapse: collapse;
+                background-color: rgb(211, 211, 211);
+            }
+        </style>
+    </form>
+</body>
+</html>
